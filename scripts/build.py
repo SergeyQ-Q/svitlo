@@ -18,6 +18,7 @@ KYIV = ZoneInfo("Europe/Kyiv")
 OUT = os.path.join(os.path.dirname(__file__), "..", "docs")
 STATE = os.path.join(OUT, "state.json")
 KEEP_DAYS = 7
+SRC_INFO = {}
 UA = {"User-Agent": "Mozilla/5.0 (svitlo-calendar)"}
 
 DTEK_URL = "https://raw.githubusercontent.com/Baskerville42/outage-data-ua/main/data/dnipro.json"
@@ -45,6 +46,9 @@ def merge(intervals):
 def dtek_days():
     """-> {calendar_id: {date_iso: [[start,end,kind],...]}}, names"""
     d = get_json(DTEK_URL)
+    global SRC_INFO
+    SRC_INFO = {"update": d.get("fact", {}).get("update") or d.get("fact", {}).get("updateFact"),
+                "fetched": d.get("lastUpdated")}
     names = d.get("preset", {}).get("sch_names", {})
     res, labels = {}, {}
     for ts, groups in d.get("fact", {}).get("data", {}).items():
@@ -130,11 +134,19 @@ def ics(cid, label, days):
             L += [
                 "BEGIN:VEVENT", f"UID:{uid}@svitlo", f"DTSTAMP:{now}",
                 f"DTSTART:{fmt(day, s)}", f"DTEND:{fmt(day, e)}",
-                f"SUMMARY:{title}", f"DESCRIPTION:{label}", "TRANSP:TRANSPARENT",
+                f"SUMMARY:{title}", f"DESCRIPTION:{label}\\nГрафік оператора від: {SRC_INFO.get('update') or '?'}", "TRANSP:TRANSPARENT",
                 "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:Через 15 хв відключення світла",
                 "TRIGGER:-PT15M", "END:VALARM",
                 "END:VEVENT",
             ]
+    fetched = SRC_INFO.get("fetched")
+    if fetched:
+        age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(fetched.replace("Z", "+00:00"))
+        if age > dt.timedelta(hours=1):
+            today = dt.datetime.now(KYIV).date().isoformat()
+            L += ["BEGIN:VEVENT", f"UID:stale-{cid}@svitlo", f"DTSTAMP:{now}",
+                  f"DTSTART;VALUE=DATE:{today.replace('-', '')}",
+                  "SUMMARY:⚠️ Графік давно не оновлювався — перевір у ДТЕК/ЦЕК", "END:VEVENT"]
     L.append("END:VCALENDAR")
     return "\r\n".join(L) + "\r\n"
 
