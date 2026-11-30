@@ -151,6 +151,43 @@ def ics(cid, label, days):
     return "\r\n".join(L) + "\r\n"
 
 
+def ics_allday(cid, label, days):
+    """One all-day event per day listing outage hours: no column split in Calendar."""
+    now = "20261201T000000Z"
+    L = [
+        "BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//svitlo-calendar//UA",
+        "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+        f"X-WR-CALNAME:Світло (день): {label}", "X-WR-TIMEZONE:Europe/Kyiv",
+        "REFRESH-INTERVAL;VALUE=DURATION:PT10M", "X-PUBLISHED-TTL:PT10M",
+    ]
+    hm = lambda m: f"{m // 60:02d}:{m % 60:02d}"
+    for day in sorted(days):
+        ev = sorted(days[day])
+        off = [f"{hm(s)}–{hm(e)}" for s, e, k in ev if k == "off"]
+        maybe = [f"{hm(s)}–{hm(e)}" for s, e, k in ev if k != "off"]
+        if not off and not maybe:
+            title = "🟢 Без відключень"
+        else:
+            title = "🔴 " + ", ".join(off) if off else ""
+            if maybe:
+                title += (" · " if title else "") + "🟡 " + ", ".join(maybe)
+        d = day.replace("-", "")
+        nd = (dt.date.fromisoformat(day) + dt.timedelta(days=1)).strftime("%Y%m%d")
+        uid = hashlib.sha1(f"{cid}-day-{day}".encode()).hexdigest()
+        L += ["BEGIN:VEVENT", f"UID:{uid}@svitlo", f"DTSTAMP:{now}",
+              f"DTSTART;VALUE=DATE:{d}", f"DTEND;VALUE=DATE:{nd}",
+              f"SUMMARY:{title}", f"DESCRIPTION:{label}\\nГрафік оператора від: {SRC_INFO.get('update') or '?'}",
+              "TRANSP:TRANSPARENT"]
+        for s, e, k in ev:
+            if k == "off":
+                L += ["BEGIN:VALARM", "ACTION:DISPLAY",
+                      f"DESCRIPTION:О {hm(s)} відключення світла (до {hm(e)})",
+                      f"TRIGGER;VALUE=DATE-TIME:{fmt(day, s - 15)}", "END:VALARM"]
+        L.append("END:VEVENT")
+    L.append("END:VCALENDAR")
+    return "\r\n".join(L) + "\r\n"
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     state = {}
@@ -172,6 +209,8 @@ def main():
     for cid, days in cals.items():
         with open(os.path.join(OUT, cid + ".ics"), "w", encoding="utf-8", newline="") as f:
             f.write(ics(cid, labels.get(cid, cid), days))
+        with open(os.path.join(OUT, cid + "-day.ics"), "w", encoding="utf-8", newline="") as f:
+            f.write(ics_allday(cid, labels.get(cid, cid), days))
     json.dump({"cals": cals, "labels": labels}, open(STATE, "w"), ensure_ascii=False, indent=0, sort_keys=True)
     # index page
     items = "".join(
