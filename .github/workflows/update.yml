@@ -37,7 +37,7 @@ jobs:
               git commit -qm "update $(TZ=Europe/Kyiv date '+%d.%m %H:%M')"
               git push -q origin HEAD:main || { git pull -q --rebase -X theirs origin main && git push -q origin HEAD:main; } || true
             fi
-            [ "$i" -lt "$ROUNDS" ] && sleep 240
+            if [ "$i" -lt "$ROUNDS" ]; then sleep 240; fi
           done
       - name: restart loop
         if: github.event_name != 'schedule' && !cancelled()
