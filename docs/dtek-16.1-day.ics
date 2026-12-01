@@ -85,10 +85,10 @@ TRIGGER;VALUE=DATE-TIME:20261202T164500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7378ab25822a94789e1fdff4330bf6d296acaf64@svitlo
+UID:762f50505eb1332d5cb40d73859fb0b2a6dd050a@svitlo
 DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261202
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
 SUMMARY:ℹ️ ДТЕК: діють стабілізаційні відключення електроенергії
 DESCRIPTION:За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nІндивідуальні графіки за адресою доступні на сайті.
 TRANSP:TRANSPARENT
