@@ -48,7 +48,11 @@ def dtek_days():
     d = get_json(DTEK_URL)
     global SRC_INFO
     SRC_INFO = {"update": d.get("fact", {}).get("update") or d.get("fact", {}).get("updateFact"),
-                "fetched": d.get("lastUpdated")}
+                "fetched": d.get("lastUpdated"),
+                "attention": (d.get("attention") or {}).get("text") or "",
+                "today_has_fact": any(
+                    dt.datetime.fromtimestamp(int(t), KYIV).date() == dt.datetime.now(KYIV).date()
+                    for t in d.get("fact", {}).get("data", {}))}
     names = d.get("preset", {}).get("sch_names", {})
     res, labels = {}, {}
     for ts, groups in d.get("fact", {}).get("data", {}).items():
@@ -113,6 +117,36 @@ def yasno_days():
     return res, labels
 
 
+EMERG_WORDS = ("екстрен", "аварійн", "не діють", "не діє")
+
+
+def notice_lines(cid, now):
+    """All-day warning when DTEK says emergency outages are on / schedule not applied / no schedule."""
+    if not cid.startswith("dtek-") or cid.startswith("dtek-cek"):
+        return []
+    att = SRC_INFO.get("attention", "")
+    today = dt.datetime.now(KYIV).date()
+    nd = (today + dt.timedelta(days=1)).strftime("%Y%m%d")
+    alarm = True
+    if any(w in att.lower() for w in EMERG_WORDS):
+        title, desc = "⚠️ Екстрені відключення — графік може не діяти", att
+    elif not SRC_INFO.get("today_has_fact", True):
+        title, desc = "⚠️ Графіка на сьогодні немає", att or "ДТЕК не опублікував графік на сьогодні"
+    elif att.strip():
+        first = att.strip().split("\n")[0]
+        first = first.replace("За наказом НЕК Укренерго сьогодні ", "").rstrip(".")
+        title, desc, alarm = "ℹ️ ДТЕК: " + first[:80], att, False
+    else:
+        return []
+    desc = desc.replace("\\", "").replace("\n", "\\n").replace(",", "\\,").replace(";", "\\;")
+    uid = hashlib.sha1(f"notice-{cid}-{today}-{title}".encode()).hexdigest()
+    return ["BEGIN:VEVENT", f"UID:{uid}@svitlo", f"DTSTAMP:{now}",
+            f"DTSTART;VALUE=DATE:{today.strftime('%Y%m%d')}", f"DTEND;VALUE=DATE:{nd}",
+            f"SUMMARY:{title}", f"DESCRIPTION:{desc}", "TRANSP:TRANSPARENT"] + (
+            ["BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{title}", "TRIGGER:PT0S", "END:VALARM"] if alarm else []
+            ) + ["END:VEVENT"]
+
+
 def fmt(date_iso, minutes):
     d = dt.date.fromisoformat(date_iso)
     t = dt.datetime(d.year, d.month, d.day, tzinfo=KYIV) + dt.timedelta(minutes=minutes)
@@ -139,6 +173,7 @@ def ics(cid, label, days):
                 "TRIGGER:-PT15M", "END:VALARM",
                 "END:VEVENT",
             ]
+    L += notice_lines(cid, now)
     fetched = SRC_INFO.get("fetched")
     if fetched:
         age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(fetched.replace("Z", "+00:00"))
@@ -184,6 +219,7 @@ def ics_allday(cid, label, days):
                       f"DESCRIPTION:О {hm(s)} відключення світла (до {hm(e)})",
                       f"TRIGGER;VALUE=DATE-TIME:{fmt(day, s - 15)}", "END:VALARM"]
         L.append("END:VEVENT")
+    L += notice_lines(cid, now)
     L.append("END:VCALENDAR")
     return "\r\n".join(L) + "\r\n"
 

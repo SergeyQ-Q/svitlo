@@ -91,4 +91,13 @@ DESCRIPTION:Через 15 хв відключення світла
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:f0549241c5b0374f2259da28863601abf703d387@svitlo
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:ℹ️ ДТЕК: діють стабілізаційні відключення електроенергії
+DESCRIPTION:За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nІндивідуальні графіки за адресою доступні на сайті.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
