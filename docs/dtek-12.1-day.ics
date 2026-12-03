@@ -99,12 +99,17 @@ TRIGGER;VALUE=DATE-TIME:20261203T134500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:9c30779d0c1f66a54f6f24ed9218649e5beaeac8@svitlo
+UID:c012d257fc2ce0eb578bb337e3619447be91f5cb@svitlo
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:ℹ️ ДТЕК: діють стабілізаційні відключення електроенергії
-DESCRIPTION:За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nІндивідуальні графіки за адресою доступні на сайті.
+SUMMARY:⚠️ Екстрені відключення — графік може не діяти
+DESCRIPTION:За наказом НЕК Укренерго в м. Дніпро та Дніпровський район\, м. Самар та Самарівський район діють екстрені відключення.\nДля решти області діють стабілізаційні відключення. Індивідуальні графіки за адресою доступні на сайті.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚠️ Екстрені відключення — графік може не діяти
+TRIGGER:PT0S
+END:VALARM
 END:VEVENT
 END:VCALENDAR
