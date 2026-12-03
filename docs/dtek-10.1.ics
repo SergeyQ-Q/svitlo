@@ -162,10 +162,10 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:608e0ccdf9196b86ed6791e4fcd1807561238dd0@svitlo
+UID:d67c24fabf7785aa027107e529b2684cdf3d47f2@svitlo
 DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
 SUMMARY:⚠️ Екстрені відключення — графік може не діяти
 DESCRIPTION:За наказом НЕК Укренерго в м. Дніпро та Дніпровський район\, м. Самар та Самарівський район\, м. Марганець діють екстрені відключення.\nДля решти області діють стабілізаційні відключення. Індивідуальні графіки за адресою доступні на сайті.
 TRANSP:TRANSPARENT
@@ -178,7 +178,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:stale-dtek-10.1@svitlo
 DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
+DTSTART;VALUE=DATE:20261204
 SUMMARY:⚠️ Графік давно не оновлювався — перевір у ДТЕК/ЦЕК
 END:VEVENT
 END:VCALENDAR
