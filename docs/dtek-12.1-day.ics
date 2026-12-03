@@ -98,13 +98,4 @@ DESCRIPTION:О 16:00 відключення світла (до 22:30)
 TRIGGER;VALUE=DATE-TIME:20261203T134500Z
 END:VALARM
 END:VEVENT
-BEGIN:VEVENT
-UID:9c30779d0c1f66a54f6f24ed9218649e5beaeac8@svitlo
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:ℹ️ ДТЕК: діють стабілізаційні відключення електроенергії
-DESCRIPTION:За наказом НЕК Укренерго сьогодні діють стабілізаційні відключення електроенергії.\nІндивідуальні графіки за адресою доступні на сайті.
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
