@@ -203,4 +203,10 @@ DESCRIPTION:⚠️ Екстрені відключення — графік мо
 TRIGGER:PT0S
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:stale-dtek-2.1@svitlo
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:⚠️ Графік давно не оновлювався — перевір у ДТЕК/ЦЕК
+END:VEVENT
 END:VCALENDAR

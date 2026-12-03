@@ -147,4 +147,10 @@ DESCRIPTION:Через 15 хв відключення світла
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:stale-yasno-dnem-3.1@svitlo
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261203
+SUMMARY:⚠️ Графік давно не оновлювався — перевір у ДТЕК/ЦЕК
+END:VEVENT
 END:VCALENDAR
