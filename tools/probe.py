@@ -6,21 +6,16 @@ def get(path, **q):
     try:
         with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
             t = r.read().decode()
-        print("OK", url, "\n", t[:1500], "\n")
+        print("OK", path, q, "\n", t[:800], "\n")
         return json.loads(t)
     except Exception as e:
-        print("ERR", url, e, getattr(e, "read", lambda: b"")()[:300])
-regs = get("regions") or []
-for reg in regs:
-    if "дніпр" not in json.dumps(reg, ensure_ascii=False).lower():
-        continue
-    for dso in reg.get("dsos", []):
-        r, d = reg["id"], dso["id"]
-        for q in ("Університетський", "Університ", "Кривий Ріг"):
-            s = get("streets", regionId=r, dsoId=d, query=q)
-            if isinstance(s, list) and s:
-                st = s[0]
-                h = get("houses", regionId=r, dsoId=d, streetId=st.get("id"), query="10")
-                if isinstance(h, list) and h:
-                    get("group", regionId=r, dsoId=d, streetId=st.get("id"), houseId=h[0].get("id"))
-                break
+        print("ERR", path, q, e, getattr(e, "read", lambda: b"")()[:250])
+r, d = 3, 301
+c = get("cities", regionId=r, dsoId=d, query="Кривий")
+cid = c[0]["id"] if isinstance(c, list) and c else None
+s = get("streets", regionId=r, dsoId=d, cityId=cid, query="Університетський")
+sid = s[0]["id"] if isinstance(s, list) and s else 4430
+h = get("houses", regionId=r, dsoId=d, cityId=cid, streetId=sid, query="10")
+hid = h[0]["id"] if isinstance(h, list) and h else 174618
+for path in ("group", "groups", "house-group", "address-group"):
+    get(path, regionId=r, dsoId=d, cityId=cid, streetId=sid, houseId=hid)
