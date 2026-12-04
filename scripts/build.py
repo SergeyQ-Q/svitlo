@@ -117,6 +117,7 @@ def yasno_days():
     return res, labels
 
 
+YASNO_OK = False
 EMERG_WORDS = ("екстрен", "аварійн", "не діють", "не діє")
 
 
@@ -225,6 +226,7 @@ def ics_allday(cid, label, days):
 
 
 def main():
+    global YASNO_OK
     os.makedirs(OUT, exist_ok=True)
     state = {}
     if os.path.exists(STATE):
@@ -233,12 +235,32 @@ def main():
     for src in (dtek_days, yasno_days):
         try:
             r, lb = src()
+            if src is yasno_days and any(c.startswith("yasno-dnem-") for c in r):
+                YASNO_OK = True
             labels.update(lb)
             for cid, days in r.items():
                 cals.setdefault(cid, {}).update(days)
             print(src.__name__, "ok:", len(r), "calendars")
         except Exception as e:  # keep old data on failure
             print(src.__name__, "FAILED:", e, file=sys.stderr)
+    # Yasno is DTEK's own app and gets new schedules first; the GitHub mirror
+    # (Baskerville42) sometimes lags for hours. Prefer Yasno days for DTEK queues.
+    fresh = 0
+    for cid in list(cals):
+        if not cid.startswith("yasno-dnem-"):
+            continue
+        tgt = "dtek-" + cid[len("yasno-dnem-"):]
+        for day, ev in cals[cid].items():
+            have = cals.setdefault(tgt, {}).get(day)
+            if any(k == "maybe" for _, _, k in ev) and have:
+                continue  # Yasno has no real schedule for that day yet
+            if have != ev:
+                fresh += 1
+            cals[tgt][day] = ev
+    if YASNO_OK:
+        SRC_INFO["fetched"] = None  # data is fresh via Yasno, no stale warning
+        SRC_INFO["update"] = "Yasno, " + dt.datetime.now(KYIV).strftime("%d.%m %H:%M")
+    print("yasno overrides for dtek:", fresh)
     cutoff = (dt.datetime.now(KYIV).date() - dt.timedelta(days=KEEP_DAYS)).isoformat()
     for cid in cals:
         cals[cid] = {d: v for d, v in cals[cid].items() if d >= cutoff}
