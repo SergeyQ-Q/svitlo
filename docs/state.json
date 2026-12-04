@@ -4336,5 +4336,127 @@
 "yasno-dnem-7.1": "Yasno/ДнЕМ черга 7.1",
 "yasno-dnem-8.1": "Yasno/ДнЕМ черга 8.1",
 "yasno-dnem-9.1": "Yasno/ДнЕМ черга 9.1"
+},
+"status": {
+"cek-1.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-1.2": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-2.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-2.2": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-3.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-3.2": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-4.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-4.2": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-5.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-5.2": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-6.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"cek-6.2": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-1.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-10.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-11.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-12.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-13.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-14.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-15.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-16.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-17.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-18.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-2.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-3.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-4.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-5.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-6.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-7.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-8.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+},
+"yasno-dnem-9.1": {
+"2026-12-04": "ScheduleApplies",
+"2026-12-05": "WaitingForSchedule"
+}
 }
 }
