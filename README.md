@@ -5,4 +5,4 @@
 Підписка в Apple Calendar: Календар → Додати календар → Календар-підписка → вставити
 `https://raw.githubusercontent.com/<user>/<repo>/main/docs/dtek-3.1.ics` (заміни чергу).
 
-Дані: [Baskerville42/outage-data-ua](https://github.com/Baskerville42/outage-data-ua), app.yasno.ua.
+Дані беруться напряму в оператора: app.yasno.ua (застосунок ДТЕК) і сайт dtek-dnem.com.ua.

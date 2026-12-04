@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
 """Builds .ics calendars of power outages for Dnipropetrovsk oblast (incl. Kryvyi Rih).
 
-Sources:
-  DTEK DnEM: https://github.com/Baskerville42/outage-data-ua (data/dnipro.json)
-  Yasno (DnEM / ЦЕК): app.yasno.ua public API
+Sources (operator's own, no third-party mirrors):
+  Yasno (DTEK's app, DnEM / ЦЕК): app.yasno.ua public API
+  DTEK DnEM site: https://www.dtek-dnem.com.ua/ua/shutdowns (DisconSchedule.fact in page)
 Outputs calendars into docs/ (served by GitHub Pages).
 """
 import datetime as dt
 import hashlib
 import json
+import html as htmlmod
 import os
+import re
 import sys
 import urllib.request
 from zoneinfo import ZoneInfo
@@ -20,8 +22,14 @@ STATE = os.path.join(OUT, "state.json")
 KEEP_DAYS = 7
 SRC_INFO = {}
 UA = {"User-Agent": "Mozilla/5.0 (svitlo-calendar)"}
+BROWSER = {
+    "User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+                  "(KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+    "Accept-Language": "uk-UA,uk;q=0.9,en;q=0.5",
+}
 
-DTEK_URL = "https://raw.githubusercontent.com/Baskerville42/outage-data-ua/main/data/dnipro.json"
+DTEK_SITE = "https://www.dtek-dnem.com.ua/ua/shutdowns"
 YASNO_REGIONS = "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/regions"
 YASNO_PLANNED = "https://app.yasno.ua/api/blackout-service/public/shutdowns/regions/{r}/dsos/{d}/planned-outages"
 
@@ -43,9 +51,34 @@ def merge(intervals):
     return out
 
 
+def js_obj(page, name):
+    m = re.search(re.escape(name) + r"\s*=\s*", page)
+    if not m:
+        return None
+    return json.JSONDecoder().raw_decode(page[m.end():])[0]
+
+
+def load_dtek_site():
+    """Reads the schedule straight from the DTEK DnEM site."""
+    req = urllib.request.Request(DTEK_SITE, headers=BROWSER)
+    with urllib.request.urlopen(req, timeout=40) as r:
+        page = r.read().decode("utf-8", "replace")
+    fact = js_obj(page, "DisconSchedule.fact")
+    if not fact:
+        raise RuntimeError(f"no schedule in page ({len(page)} bytes): {page[:150]!r}")
+    att = ""
+    m = re.search(r'class="[^"]*m-attention__text[^"]*"[^>]*>(.*?)</div>', page, re.S)
+    if m:
+        att = htmlmod.unescape(re.sub(r"<[^>]+>", "\n", m.group(1)))
+        att = "\n".join(x.strip() for x in att.splitlines() if x.strip())
+    return {"fact": fact, "preset": js_obj(page, "DisconSchedule.preset") or {},
+            "attention": {"text": att},
+            "lastUpdated": dt.datetime.now(dt.timezone.utc).isoformat()}
+
+
 def dtek_days():
     """-> {calendar_id: {date_iso: [[start,end,kind],...]}}, names"""
-    d = get_json(DTEK_URL)
+    d = load_dtek_site()
     global SRC_INFO
     SRC_INFO = {"update": d.get("fact", {}).get("update") or d.get("fact", {}).get("updateFact"),
                 "fetched": d.get("lastUpdated"),
@@ -243,8 +276,8 @@ def main():
             print(src.__name__, "ok:", len(r), "calendars")
         except Exception as e:  # keep old data on failure
             print(src.__name__, "FAILED:", e, file=sys.stderr)
-    # Yasno is DTEK's own app and gets new schedules first; the GitHub mirror
-    # (Baskerville42) sometimes lags for hours. Prefer Yasno days for DTEK queues.
+    # Yasno is DTEK's own app and gets new schedules first; the DTEK site
+    # can lag behind. Prefer Yasno days for DTEK queues.
     fresh = 0
     for cid in list(cals):
         if not cid.startswith("yasno-dnem-"):
