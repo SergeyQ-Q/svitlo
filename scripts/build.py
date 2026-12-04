@@ -265,7 +265,7 @@ def main():
     if os.path.exists(STATE):
         state = json.load(open(STATE))
     cals, labels = state.get("cals", {}), state.get("labels", {})
-    for src in (dtek_days, yasno_days):
+    for src in (yasno_days,):  # DTEK site answers 403 to scripts; Yasno is DTEK's own API
         try:
             r, lb = src()
             if src is yasno_days and any(c.startswith("yasno-dnem-") for c in r):
