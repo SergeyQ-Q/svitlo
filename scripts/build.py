@@ -141,6 +141,7 @@ def yasno_days():
                         continue
                     date = dt.datetime.fromisoformat(day["date"]).astimezone(KYIV).date().isoformat()
                     status = day.get("status")
+                    STATUS.setdefault(cid, {})[date] = status
                     ev = []
                     if status in ("ScheduleApplies", "WaitingForSchedule", None):
                         for sl in day.get("slots", []):
@@ -152,9 +153,11 @@ def yasno_days():
 
 # Address calendars: queue is looked up in Yasno on every run, so if DTEK moves
 # the house to another queue the calendar follows. File: docs/addr-<slug>.ics
+# "group" is the queue written by hand; it is checked against Yasno on every run
+# and a warning appears in the calendar if they differ or the address is not found.
 ADDRESSES = [
-    {"slug": "dim", "name": "Дім", "city": "Кривий Ріг", "street": "Університетський", "house": "10"},
-    {"slug": "katerynivska", "name": "Катеринівська", "city": "Кривий Ріг", "street": "Катеринівська", "house": "4"},
+    {"slug": "dim", "name": "Дім", "city": "Кривий Ріг", "street": "Університетський", "house": "10", "group": "8.1"},
+    {"slug": "katerynivska", "name": "Катеринівська", "city": "Кривий Ріг", "street": "Катеринівська", "house": "4", "group": "4.1"},
 ]
 YASNO_ADDR = "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/"
 
@@ -168,12 +171,10 @@ def addr_group(a, region=3, dso=301):
 
     def pick(items, want):
         want = want.lower()
-        for it in items:  # exact match first, then first suggestion
+        for it in items:  # only an exact match counts, no guessing
             if it["value"].lower().split(". ")[-1] == want:
                 return it["id"]
-        if not items:
-            raise RuntimeError("not found: " + want)
-        return items[0]["id"]
+        raise RuntimeError(f"'{want}' не знайдено, є: " + ", ".join(i["value"] for i in items[:8]))
 
     city = pick(q("cities", query=a["city"]), a["city"])
     street = pick(q("streets", cityId=city, query=a["street"]), a["street"])
@@ -182,35 +183,44 @@ def addr_group(a, region=3, dso=301):
     return f'{g["group"]}.{g["subgroup"]}'
 
 
+ADDR_WARN = {}  # calendar id -> warning text
+STATUS = {}     # yasno calendar id -> {date: Yasno day status}
+BASE = {}       # any calendar id -> yasno calendar id whose status applies
+STATUS_TEXT = {
+    "EmergencyShutdowns": "Екстрені відключення — графік не діє",
+    "WaitingForSchedule": "Графік ще не опубліковано — години можуть змінитись",
+}
+
+
+def status_warning(cid, day):
+    st = STATUS.get(BASE.get(cid, cid), {}).get(day)
+    if st in (None, "ScheduleApplies"):
+        return None
+    return STATUS_TEXT.get(st, f"ДТЕК: {st} — графік може не діяти")
 YASNO_OK = False
 EMERG_WORDS = ("екстрен", "аварійн", "не діють", "не діє")
 
 
-def notice_lines(cid, now):
-    """All-day warning when DTEK says emergency outages are on / schedule not applied / no schedule."""
-    if not cid.startswith("dtek-") or cid.startswith("dtek-cek"):
-        return []
-    att = SRC_INFO.get("attention", "")
-    today = dt.datetime.now(KYIV).date()
-    nd = (today + dt.timedelta(days=1)).strftime("%Y%m%d")
-    alarm = True
-    if any(w in att.lower() for w in EMERG_WORDS):
-        title, desc = "⚠️ Екстрені відключення — графік може не діяти", att
-    elif not SRC_INFO.get("today_has_fact", True):
-        title, desc = "⚠️ Графіка на сьогодні немає", att or "ДТЕК не опублікував графік на сьогодні"
-    elif att.strip():
-        first = att.strip().split("\n")[0]
-        first = first.replace("За наказом НЕК Укренерго сьогодні ", "").rstrip(".")
-        title, desc, alarm = "ℹ️ ДТЕК: " + first[:80], att, False
-    else:
-        return []
-    desc = desc.replace("\\", "").replace("\n", "\\n").replace(",", "\\,").replace(";", "\\;")
-    uid = hashlib.sha1(f"notice-{cid}-{today}-{title}".encode()).hexdigest()
-    return ["BEGIN:VEVENT", f"UID:{uid}@svitlo", f"DTSTAMP:{now}",
-            f"DTSTART;VALUE=DATE:{today.strftime('%Y%m%d')}", f"DTEND;VALUE=DATE:{nd}",
-            f"SUMMARY:{title}", f"DESCRIPTION:{desc}", "TRANSP:TRANSPARENT"] + (
-            ["BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{title}", "TRIGGER:PT0S", "END:VALARM"] if alarm else []
-            ) + ["END:VEVENT"]
+def notice_lines(cid, now, days):
+    """All-day warning for every day where Yasno says the schedule does not apply
+    (emergency outages, schedule not published yet, any other status)."""
+    out = []
+    for day in sorted(days):
+        w = status_warning(cid, day)
+        if not w:
+            continue
+        d = dt.date.fromisoformat(day)
+        if d < dt.datetime.now(KYIV).date():
+            continue
+        title = "⚠️ " + w
+        uid = hashlib.sha1(f"notice-{cid}-{day}-{title}".encode()).hexdigest()
+        out += ["BEGIN:VEVENT", f"UID:{uid}@svitlo", f"DTSTAMP:{now}",
+                f"DTSTART;VALUE=DATE:{d.strftime('%Y%m%d')}",
+                f"DTEND;VALUE=DATE:{(d + dt.timedelta(days=1)).strftime('%Y%m%d')}",
+                f"SUMMARY:{title}", "TRANSP:TRANSPARENT",
+                "BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{title}", "TRIGGER:PT0S", "END:VALARM",
+                "END:VEVENT"]
+    return out
 
 
 def fmt(date_iso, minutes):
@@ -239,7 +249,11 @@ def ics(cid, label, days):
                 "TRIGGER:-PT15M", "END:VALARM",
                 "END:VEVENT",
             ]
-    L += notice_lines(cid, now)
+    L += notice_lines(cid, now, days)
+    if cid in ADDR_WARN:
+        today = dt.datetime.now(KYIV).date().strftime("%Y%m%d")
+        L += ["BEGIN:VEVENT", f"UID:addrwarn-{cid}-{today}@svitlo", f"DTSTAMP:{now}",
+              f"DTSTART;VALUE=DATE:{today}", f"SUMMARY:⚠️ {ADDR_WARN[cid]}", "END:VEVENT"]
     fetched = SRC_INFO.get("fetched")
     if fetched:
         age = dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(fetched.replace("Z", "+00:00"))
@@ -266,8 +280,9 @@ def ics_allday(cid, label, days):
         ev = sorted(days[day])
         off = [f"{hm(s)}–{hm(e)}" for s, e, k in ev if k == "off"]
         maybe = [f"{hm(s)}–{hm(e)}" for s, e, k in ev if k != "off"]
+        warn = status_warning(cid, day)
         if not off and not maybe:
-            title = "🟢 Без відключень"
+            title = ("⚠️ " + warn) if warn else "🟢 Без відключень"
         else:
             title = "🔴 " + ", ".join(off) if off else ""
             if maybe:
@@ -285,7 +300,11 @@ def ics_allday(cid, label, days):
                       f"DESCRIPTION:О {hm(s)} відключення світла (до {hm(e)})",
                       f"TRIGGER;VALUE=DATE-TIME:{fmt(day, s - 15)}", "END:VALARM"]
         L.append("END:VEVENT")
-    L += notice_lines(cid, now)
+    L += notice_lines(cid, now, days)
+    if cid in ADDR_WARN:
+        today = dt.datetime.now(KYIV).date().strftime("%Y%m%d")
+        L += ["BEGIN:VEVENT", f"UID:addrwarn-{cid}-{today}@svitlo", f"DTSTAMP:{now}",
+              f"DTSTART;VALUE=DATE:{today}", f"SUMMARY:⚠️ {ADDR_WARN[cid]}", "END:VEVENT"]
     L.append("END:VCALENDAR")
     return "\r\n".join(L) + "\r\n"
 
@@ -297,6 +316,7 @@ def main():
     if os.path.exists(STATE):
         state = json.load(open(STATE))
     cals, labels = state.get("cals", {}), state.get("labels", {})
+    STATUS.update(state.get("status", {}))
     for src in (yasno_days,):  # DTEK site answers 403 to scripts; Yasno is DTEK's own API
         try:
             r, lb = src()
@@ -326,16 +346,26 @@ def main():
         SRC_INFO["fetched"] = None  # data is fresh via Yasno, no stale warning
         SRC_INFO["update"] = "Yasno, " + dt.datetime.now(KYIV).strftime("%d.%m %H:%M")
     print("yasno overrides for dtek:", fresh)
+    for c in list(cals):
+        if c.startswith("dtek-") and not c.startswith("dtek-cek"):
+            BASE[c] = "yasno-dnem-" + c[5:]
     groups = state.get("addr_groups", {})
     for a in ADDRESSES:
+        cid = "addr-" + a["slug"]
+        manual = a.get("group")
         try:
             groups[a["slug"]] = addr_group(a)
+            if manual and groups[a["slug"]] != manual:
+                ADDR_WARN[cid] = f"Черга не збігається: вписано {manual}, а по адресі {groups[a['slug']]}"
         except Exception as e:  # keep last known queue
+            ADDR_WARN[cid] = f"Не вдалося перевірити адресу: {e}"
             print("address lookup failed", a["slug"], e, file=sys.stderr)
-        g = groups.get(a["slug"])
+        g = groups.get(a["slug"]) or manual
+        if cid in ADDR_WARN:
+            print("ADDRESS CHECK:", a["slug"], ADDR_WARN[cid], file=sys.stderr)
         if g and ("dtek-" + g) in cals:
-            cid = "addr-" + a["slug"]
             cals[cid] = dict(cals["dtek-" + g])
+            BASE[cid] = "yasno-dnem-" + g
             labels[cid] = f'{a["name"]} ({a["street"]} {a["house"]}) · черга {g}'
             print("address", a["slug"], "-> queue", g)
     cutoff = (dt.datetime.now(KYIV).date() - dt.timedelta(days=KEEP_DAYS)).isoformat()
@@ -346,7 +376,7 @@ def main():
             f.write(ics(cid, labels.get(cid, cid), days))
         with open(os.path.join(OUT, cid + "-day.ics"), "w", encoding="utf-8", newline="") as f:
             f.write(ics_allday(cid, labels.get(cid, cid), days))
-    json.dump({"cals": cals, "labels": labels, "addr_groups": groups}, open(STATE, "w"), ensure_ascii=False, indent=0, sort_keys=True)
+    json.dump({"cals": cals, "labels": labels, "addr_groups": groups, "status": STATUS}, open(STATE, "w"), ensure_ascii=False, indent=0, sort_keys=True)
     # index page
     items = "".join(
         f'<li><b>{labels.get(c, c)}</b><br><a href="{c}.ics">{c}.ics</a></li>'
