@@ -150,6 +150,37 @@ def yasno_days():
     return res, labels
 
 
+# Address calendars: queue is looked up in Yasno on every run, so if DTEK moves
+# the house to another queue the calendar follows. File: docs/addr-<slug>.ics
+ADDRESSES = [
+    {"slug": "dim", "name": "Дім", "city": "Кривий Ріг", "street": "Університетський", "house": "10"},
+]
+YASNO_ADDR = "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/"
+
+
+def addr_group(a, region=3, dso=301):
+    """-> '8.1' for an address via Yasno address search."""
+    from urllib.parse import urlencode
+
+    def q(path, **kw):
+        return get_json(YASNO_ADDR + path + "?" + urlencode({"regionId": region, "dsoId": dso, **kw}))
+
+    def pick(items, want):
+        want = want.lower()
+        for it in items:  # exact match first, then first suggestion
+            if it["value"].lower().split(". ")[-1] == want:
+                return it["id"]
+        if not items:
+            raise RuntimeError("not found: " + want)
+        return items[0]["id"]
+
+    city = pick(q("cities", query=a["city"]), a["city"])
+    street = pick(q("streets", cityId=city, query=a["street"]), a["street"])
+    house = pick(q("houses", cityId=city, streetId=street, query=a["house"]), a["house"])
+    g = q("group", cityId=city, streetId=street, houseId=house)
+    return f'{g["group"]}.{g["subgroup"]}'
+
+
 YASNO_OK = False
 EMERG_WORDS = ("екстрен", "аварійн", "не діють", "не діє")
 
@@ -294,6 +325,18 @@ def main():
         SRC_INFO["fetched"] = None  # data is fresh via Yasno, no stale warning
         SRC_INFO["update"] = "Yasno, " + dt.datetime.now(KYIV).strftime("%d.%m %H:%M")
     print("yasno overrides for dtek:", fresh)
+    groups = state.get("addr_groups", {})
+    for a in ADDRESSES:
+        try:
+            groups[a["slug"]] = addr_group(a)
+        except Exception as e:  # keep last known queue
+            print("address lookup failed", a["slug"], e, file=sys.stderr)
+        g = groups.get(a["slug"])
+        if g and ("dtek-" + g) in cals:
+            cid = "addr-" + a["slug"]
+            cals[cid] = dict(cals["dtek-" + g])
+            labels[cid] = f'{a["name"]} ({a["street"]} {a["house"]}) · черга {g}'
+            print("address", a["slug"], "-> queue", g)
     cutoff = (dt.datetime.now(KYIV).date() - dt.timedelta(days=KEEP_DAYS)).isoformat()
     for cid in cals:
         cals[cid] = {d: v for d, v in cals[cid].items() if d >= cutoff}
@@ -302,7 +345,7 @@ def main():
             f.write(ics(cid, labels.get(cid, cid), days))
         with open(os.path.join(OUT, cid + "-day.ics"), "w", encoding="utf-8", newline="") as f:
             f.write(ics_allday(cid, labels.get(cid, cid), days))
-    json.dump({"cals": cals, "labels": labels}, open(STATE, "w"), ensure_ascii=False, indent=0, sort_keys=True)
+    json.dump({"cals": cals, "labels": labels, "addr_groups": groups}, open(STATE, "w"), ensure_ascii=False, indent=0, sort_keys=True)
     # index page
     items = "".join(
         f'<li><b>{labels.get(c, c)}</b><br><a href="{c}.ics">{c}.ics</a></li>'
