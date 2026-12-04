@@ -154,6 +154,7 @@ def yasno_days():
 # the house to another queue the calendar follows. File: docs/addr-<slug>.ics
 ADDRESSES = [
     {"slug": "dim", "name": "Дім", "city": "Кривий Ріг", "street": "Університетський", "house": "10"},
+    {"slug": "katerynivska", "name": "Катеринівська", "city": "Кривий Ріг", "street": "Катеринівська", "house": "4"},
 ]
 YASNO_ADDR = "https://app.yasno.ua/api/blackout-service/public/shutdowns/addresses/v2/"
 
