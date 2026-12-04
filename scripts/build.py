@@ -218,8 +218,10 @@ def notice_lines(cid, now, days):
                 f"DTSTART;VALUE=DATE:{d.strftime('%Y%m%d')}",
                 f"DTEND;VALUE=DATE:{(d + dt.timedelta(days=1)).strftime('%Y%m%d')}",
                 f"SUMMARY:{title}", "TRANSP:TRANSPARENT",
-                "BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{title}", "TRIGGER:PT0S", "END:VALARM",
                 "END:VEVENT"]
+        if "Екстрен" in w or "ДТЕК:" in w:  # alert only for real problems, not "not published yet"
+            out[-1:-1] = ["BEGIN:VALARM", "ACTION:DISPLAY", f"DESCRIPTION:{title}",
+                          "TRIGGER:PT0S", "END:VALARM"]
     return out
 
 
