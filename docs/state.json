@@ -331,7 +331,23 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+0,
+420,
+"off"
+],
+[
+720,
+1050,
+"off"
+],
+[
+1260,
+1440,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-1.2": {
@@ -427,7 +443,23 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+210,
+420,
+"off"
+],
+[
+840,
+1050,
+"off"
+],
+[
+1260,
+1440,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-2.1": {
@@ -528,7 +560,18 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+210,
+360,
+"off"
+],
+[
+630,
+1050,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-2.2": {
@@ -624,7 +667,18 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+210,
+420,
+"off"
+],
+[
+840,
+1050,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-3.1": {
@@ -730,7 +784,18 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+360,
+630,
+"off"
+],
+[
+1050,
+1260,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-3.2": {
@@ -831,7 +896,18 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+420,
+630,
+"off"
+],
+[
+840,
+1200,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-4.1": {
@@ -937,7 +1013,18 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+420,
+630,
+"off"
+],
+[
+840,
+1200,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-4.2": {
@@ -1038,7 +1125,18 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+420,
+630,
+"off"
+],
+[
+1050,
+1260,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-5.1": {
@@ -1139,7 +1237,23 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+0,
+210,
+"off"
+],
+[
+630,
+840,
+"off"
+],
+[
+1050,
+1260,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-5.2": {
@@ -1240,7 +1354,18 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+480,
+840,
+"off"
+],
+[
+1260,
+1440,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-6.1": {
@@ -1341,7 +1466,23 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+0,
+210,
+"off"
+],
+[
+630,
+840,
+"off"
+],
+[
+1050,
+1260,
+"off"
+]
+],
 "2026-12-07": []
 },
 "cek-6.2": {
@@ -1442,7 +1583,23 @@
 "off"
 ]
 ],
-"2026-12-06": [],
+"2026-12-06": [
+[
+0,
+210,
+"off"
+],
+[
+630,
+840,
+"off"
+],
+[
+1260,
+1440,
+"off"
+]
+],
 "2026-12-07": []
 },
 "dtek-1.1": {
@@ -6054,73 +6211,73 @@
 "cek-1.1": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-1.2": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-2.1": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-2.2": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-3.1": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-3.2": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-4.1": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-4.2": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-5.1": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-5.2": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-6.1": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "cek-6.2": {
 "2026-12-04": "ScheduleApplies",
 "2026-12-05": "ScheduleApplies",
-"2026-12-06": "WaitingForSchedule",
+"2026-12-06": "ScheduleApplies",
 "2026-12-07": "WaitingForSchedule"
 },
 "yasno-dnem-1.1": {
