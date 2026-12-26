@@ -77,7 +77,13 @@
 ]
 ],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+1020,
+1440,
+"off"
+]
+],
 "2026-12-27": []
 },
 "addr-katerynivska": {
@@ -268,7 +274,13 @@
 "off"
 ]
 ],
-"2026-12-26": [],
+"2026-12-26": [
+[
+480,
+600,
+"off"
+]
+],
 "2026-12-27": []
 },
 "cek-1.2": {
@@ -386,7 +398,13 @@
 "off"
 ]
 ],
-"2026-12-26": [],
+"2026-12-26": [
+[
+480,
+600,
+"off"
+]
+],
 "2026-12-27": []
 },
 "cek-2.1": {
@@ -504,7 +522,13 @@
 "off"
 ]
 ],
-"2026-12-26": [],
+"2026-12-26": [
+[
+1020,
+1200,
+"off"
+]
+],
 "2026-12-27": []
 },
 "cek-2.2": {
@@ -622,7 +646,13 @@
 "off"
 ]
 ],
-"2026-12-26": [],
+"2026-12-26": [
+[
+1020,
+1230,
+"off"
+]
+],
 "2026-12-27": []
 },
 "cek-3.1": {
@@ -740,7 +770,13 @@
 "off"
 ]
 ],
-"2026-12-26": [],
+"2026-12-26": [
+[
+600,
+810,
+"off"
+]
+],
 "2026-12-27": []
 },
 "cek-3.2": {
@@ -858,7 +894,18 @@
 "off"
 ]
 ],
-"2026-12-26": [],
+"2026-12-26": [
+[
+600,
+810,
+"off"
+],
+[
+1230,
+1440,
+"off"
+]
+],
 "2026-12-27": []
 },
 "cek-4.1": {
@@ -1217,7 +1264,13 @@
 "off"
 ]
 ],
-"2026-12-26": [],
+"2026-12-26": [
+[
+810,
+1020,
+"off"
+]
+],
 "2026-12-27": []
 },
 "cek-5.2": {
@@ -1340,7 +1393,13 @@
 "off"
 ]
 ],
-"2026-12-26": [],
+"2026-12-26": [
+[
+810,
+1020,
+"off"
+]
+],
 "2026-12-27": []
 },
 "cek-6.1": {
@@ -1652,7 +1711,13 @@
 ]
 ],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+870,
+1050,
+"off"
+]
+],
 "2026-12-27": []
 },
 "dtek-10.1": {
@@ -1791,7 +1856,18 @@
 ],
 "2026-12-24": [],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+870,
+1050,
+"off"
+],
+[
+1230,
+1260,
+"off"
+]
+],
 "2026-12-27": []
 },
 "dtek-12.1": {
@@ -2661,7 +2737,13 @@
 ]
 ],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+870,
+1050,
+"off"
+]
+],
 "2026-12-27": []
 },
 "dtek-3.1": {
@@ -2985,7 +3067,18 @@
 "off"
 ]
 ],
-"2026-12-26": [],
+"2026-12-26": [
+[
+1020,
+1200,
+"off"
+],
+[
+1230,
+1440,
+"off"
+]
+],
 "2026-12-27": []
 },
 "dtek-7.1": {
@@ -3062,7 +3155,13 @@
 ]
 ],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+1020,
+1260,
+"off"
+]
+],
 "2026-12-27": []
 },
 "dtek-8.1": {
@@ -3138,7 +3237,13 @@
 ]
 ],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+1020,
+1440,
+"off"
+]
+],
 "2026-12-27": []
 },
 "dtek-9.1": {
@@ -3270,7 +3375,13 @@
 ]
 ],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+870,
+1050,
+"off"
+]
+],
 "2026-12-27": []
 },
 "yasno-dnem-10.1": {
@@ -3409,7 +3520,18 @@
 ],
 "2026-12-24": [],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+870,
+1050,
+"off"
+],
+[
+1230,
+1260,
+"off"
+]
+],
 "2026-12-27": []
 },
 "yasno-dnem-12.1": {
@@ -4279,7 +4401,13 @@
 ]
 ],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+870,
+1050,
+"off"
+]
+],
 "2026-12-27": []
 },
 "yasno-dnem-3.1": {
@@ -4603,7 +4731,18 @@
 "off"
 ]
 ],
-"2026-12-26": [],
+"2026-12-26": [
+[
+1020,
+1200,
+"off"
+],
+[
+1230,
+1440,
+"off"
+]
+],
 "2026-12-27": []
 },
 "yasno-dnem-7.1": {
@@ -4680,7 +4819,13 @@
 ]
 ],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+1020,
+1260,
+"off"
+]
+],
 "2026-12-27": []
 },
 "yasno-dnem-8.1": {
@@ -4756,7 +4901,13 @@
 ]
 ],
 "2026-12-25": [],
-"2026-12-26": [],
+"2026-12-26": [
+[
+1020,
+1440,
+"off"
+]
+],
 "2026-12-27": []
 },
 "yasno-dnem-9.1": {
@@ -4902,7 +5053,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-1.2": {
@@ -4928,7 +5079,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-2.1": {
@@ -4954,7 +5105,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-2.2": {
@@ -4980,7 +5131,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-3.1": {
@@ -5006,7 +5157,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-3.2": {
@@ -5032,7 +5183,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-4.1": {
@@ -5058,7 +5209,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-4.2": {
@@ -5084,7 +5235,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-5.1": {
@@ -5110,7 +5261,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-5.2": {
@@ -5136,7 +5287,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-6.1": {
@@ -5162,7 +5313,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "cek-6.2": {
@@ -5188,7 +5339,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-1.1": {
@@ -5214,7 +5365,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-10.1": {
@@ -5240,7 +5391,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-11.1": {
@@ -5266,7 +5417,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-12.1": {
@@ -5292,7 +5443,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-13.1": {
@@ -5318,7 +5469,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-14.1": {
@@ -5344,7 +5495,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-15.1": {
@@ -5370,7 +5521,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-16.1": {
@@ -5396,7 +5547,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-17.1": {
@@ -5422,7 +5573,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-18.1": {
@@ -5448,7 +5599,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-2.1": {
@@ -5474,7 +5625,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-3.1": {
@@ -5500,7 +5651,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-4.1": {
@@ -5526,7 +5677,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-5.1": {
@@ -5552,7 +5703,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-6.1": {
@@ -5578,7 +5729,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-7.1": {
@@ -5604,7 +5755,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-8.1": {
@@ -5630,7 +5781,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 },
 "yasno-dnem-9.1": {
@@ -5656,7 +5807,7 @@
 "2026-12-23": "ScheduleApplies",
 "2026-12-24": "ScheduleApplies",
 "2026-12-25": "ScheduleApplies",
-"2026-12-26": "WaitingForSchedule",
+"2026-12-26": "ScheduleApplies",
 "2026-12-27": "WaitingForSchedule"
 }
 }
