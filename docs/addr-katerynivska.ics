@@ -8,40 +8,12 @@ X-WR-TIMEZONE:Europe/Kyiv
 REFRESH-INTERVAL;VALUE=DURATION:PT10M
 X-PUBLISHED-TTL:PT10M
 BEGIN:VEVENT
-UID:caedbae337bdb0e78bcb64761bb1d5f1ae57147a@svitlo
-DTSTAMP:20261201T000000Z
-DTSTART:20261220T080000Z
-DTEND:20261220T160000Z
-SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Через 15 хв відключення світла
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:578dd9e14551f7934726980816317f72581c8bf4@svitlo
-DTSTAMP:20261201T000000Z
-DTSTART:20261220T190000Z
-DTEND:20261220T220000Z
-SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Через 15 хв відключення світла
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:dc178306400dd608889e5c4b4f25796adb10d93f@svitlo
 DTSTAMP:20261201T000000Z
 DTSTART:20261221T053000Z
 DTEND:20261221T130000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 28.12 02:52
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -55,7 +27,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261221T160000Z
 DTEND:20261221T200000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 28.12 02:52
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -69,7 +41,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261222T040000Z
 DTEND:20261222T100000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 28.12 02:52
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -83,7 +55,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261222T233000Z
 DTEND:20261223T033000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 28.12 02:52
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -97,7 +69,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261224T080000Z
 DTEND:20261224T110000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 28.12 02:52
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -111,7 +83,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261224T173000Z
 DTEND:20261224T213000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 28.12 02:52
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -125,7 +97,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261225T040000Z
 DTEND:20261225T063000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 28.12 02:52
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -139,7 +111,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261228T053000Z
 DTEND:20261228T093000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 28.12 02:52
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -153,12 +125,20 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261228T160000Z
 DTEND:20261228T200000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 27.12 23:00
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 28.12 02:52
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Через 15 хв відключення світла
 TRIGGER:-PT15M
 END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:06741996d5759cb539384c7495e9a391d6c6f11d@svitlo
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:⚠️ Графік ще не опубліковано — години можуть змінитись
+TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
