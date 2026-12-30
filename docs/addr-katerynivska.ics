@@ -13,7 +13,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261222T233000Z
 DTEND:20261223T033000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -27,7 +27,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261224T080000Z
 DTEND:20261224T110000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -41,7 +41,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261224T173000Z
 DTEND:20261224T213000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -55,7 +55,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261225T040000Z
 DTEND:20261225T063000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -69,7 +69,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261228T053000Z
 DTEND:20261228T093000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -83,7 +83,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261228T160000Z
 DTEND:20261228T200000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -97,7 +97,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261229T130000Z
 DTEND:20261229T170000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -106,39 +106,29 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a3c4ff76a84055a15cf52327416ccb733a367cf8@svitlo
+UID:124d112564bfa32242cbe94f17be8f3854112ee7@svitlo
 DTSTAMP:20261201T000000Z
-DTSTART:20261230T100000Z
-DTEND:20261230T140000Z
-SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 04:56
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:⚠️ Екстрені відключення — графік не діє
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Через 15 хв відключення світла
-TRIGGER:-PT15M
+DESCRIPTION:⚠️ Екстрені відключення — графік не діє
+TRIGGER:PT0S
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:a3019cde98c60cbd133be7bbdc6cc53f73e16a6a@svitlo
-DTSTAMP:20261201T000000Z
-DTSTART:20261230T203000Z
-DTEND:20261230T220000Z
-SUMMARY:🔴 Немає світла
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 30.12 04:56
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Через 15 хв відключення світла
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:ffe65c735765edeaacee10057e2008080639406a@svitlo
+UID:a231928ded3b3ee4794628f9c1d41acb36c3730b@svitlo
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:⚠️ Графік ще не опубліковано — години можуть змінитись
+SUMMARY:⚠️ Екстрені відключення — графік не діє
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚠️ Екстрені відключення — графік не діє
+TRIGGER:PT0S
+END:VALARM
 END:VEVENT
 END:VCALENDAR

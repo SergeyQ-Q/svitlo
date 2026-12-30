@@ -13,7 +13,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:🟢 Без відключень
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -22,7 +22,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🔴 12:30–15:00, 16:00–20:00
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -41,7 +41,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🟢 Без відключень
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -50,7 +50,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🔴 20:00–24:00
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -64,7 +64,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🟢 Без відключень
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -73,7 +73,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:🔴 11:00–15:00, 21:30–24:00
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -92,7 +92,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:🔴 08:00–12:00, 12:30–13:00, 18:30–22:30
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 04:56
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -115,30 +115,43 @@ UID:8dddaa9bf38a4de85daf0dbe205b8794266871c5@svitlo
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:🔴 15:30–20:00
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 04:56
+SUMMARY:⚠️ Екстрені відключення — графік не діє
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:О 15:30 відключення світла (до 20:00)
-TRIGGER;VALUE=DATE-TIME:20261230T131500Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:33ce14990d60aaa49b348cdb370ff2692aea3b8e@svitlo
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:⚠️ Графік ще не опубліковано — години можуть змінитись
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 04:56
+SUMMARY:⚠️ Екстрені відключення — графік не діє
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 30.12 12:21
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:87af59a6b9e04bcd310ef14b4f415416b38270b4@svitlo
+UID:e6deec5b4a84dd35d5938db5ee845bf89587b409@svitlo
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:⚠️ Екстрені відключення — графік не діє
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚠️ Екстрені відключення — графік не діє
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6f4ee872bd08ce0b8c3db53972f7bfc36a2afd4c@svitlo
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:⚠️ Графік ще не опубліковано — години можуть змінитись
+SUMMARY:⚠️ Екстрені відключення — графік не діє
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚠️ Екстрені відключення — графік не діє
+TRIGGER:PT0S
+END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -56,13 +56,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-930,
-1200,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "addr-katerynivska": {
@@ -113,18 +107,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-960,
-"off"
-],
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-1.1": {
@@ -201,18 +184,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-510,
-"off"
-],
-[
-930,
-1140,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-1.2": {
@@ -299,18 +271,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-510,
-"off"
-],
-[
-960,
-1140,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-2.1": {
@@ -398,13 +359,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-930,
-1140,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-2.2": {
@@ -497,18 +452,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-510,
-"off"
-],
-[
-930,
-1140,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-3.1": {
@@ -596,18 +540,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-720,
-"off"
-],
-[
-1140,
-1350,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-3.2": {
@@ -705,18 +638,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-720,
-"off"
-],
-[
-1140,
-1200,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-4.1": {
@@ -793,13 +715,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-1140,
-1350,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-4.2": {
@@ -886,18 +802,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-720,
-"off"
-],
-[
-1140,
-1350,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-5.1": {
@@ -985,18 +890,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-930,
-"off"
-],
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-5.2": {
@@ -1089,13 +983,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-930,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-6.1": {
@@ -1182,13 +1070,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "cek-6.2": {
@@ -1264,18 +1146,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-930,
-"off"
-],
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-1.1": {
@@ -1315,18 +1186,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-960,
-"off"
-],
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-10.1": {
@@ -1372,13 +1232,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-750,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-11.1": {
@@ -1429,18 +1283,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-750,
-"off"
-],
-[
-1140,
-1380,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-12.1": {
@@ -1485,18 +1328,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-750,
-"off"
-],
-[
-1140,
-1380,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-13.1": {
@@ -1578,13 +1410,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-960,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-14.1": {
@@ -1666,13 +1492,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-15.1": {
@@ -1748,13 +1568,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-930,
-1200,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-16.1": {
@@ -1826,18 +1640,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-540,
-"off"
-],
-[
-960,
-1170,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-17.1": {
@@ -1909,13 +1712,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-750,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-18.1": {
@@ -1992,13 +1789,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-1140,
-1380,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-2.1": {
@@ -2042,13 +1833,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-960,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-3.1": {
@@ -2103,13 +1888,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-4.1": {
@@ -2160,18 +1939,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-960,
-"off"
-],
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-5.1": {
@@ -2232,18 +2000,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-540,
-"off"
-],
-[
-930,
-1170,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-6.1": {
@@ -2316,18 +2073,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-540,
-"off"
-],
-[
-960,
-1170,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-7.1": {
@@ -2373,18 +2119,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-540,
-"off"
-],
-[
-930,
-1170,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-8.1": {
@@ -2439,13 +2174,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-930,
-1200,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "dtek-9.1": {
@@ -2495,13 +2224,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-1140,
-1380,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-1.1": {
@@ -2541,18 +2264,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-960,
-"off"
-],
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-10.1": {
@@ -2598,13 +2310,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-750,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-11.1": {
@@ -2655,18 +2361,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-750,
-"off"
-],
-[
-1140,
-1380,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-12.1": {
@@ -2711,18 +2406,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-750,
-"off"
-],
-[
-1140,
-1380,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-13.1": {
@@ -2804,13 +2488,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-960,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-14.1": {
@@ -2892,13 +2570,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-15.1": {
@@ -2974,13 +2646,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-930,
-1200,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-16.1": {
@@ -3052,18 +2718,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-540,
-"off"
-],
-[
-960,
-1170,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-17.1": {
@@ -3135,13 +2790,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-510,
-750,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-18.1": {
@@ -3218,13 +2867,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-1140,
-1380,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-2.1": {
@@ -3268,13 +2911,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-960,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-3.1": {
@@ -3329,13 +2966,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-4.1": {
@@ -3386,18 +3017,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-720,
-960,
-"off"
-],
-[
-1350,
-1440,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-5.1": {
@@ -3458,18 +3078,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-540,
-"off"
-],
-[
-930,
-1170,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-6.1": {
@@ -3542,18 +3151,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-540,
-"off"
-],
-[
-960,
-1170,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-7.1": {
@@ -3599,18 +3197,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-360,
-540,
-"off"
-],
-[
-930,
-1170,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-8.1": {
@@ -3665,13 +3252,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-930,
-1200,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 },
 "yasno-dnem-9.1": {
@@ -3721,13 +3302,7 @@
 "off"
 ]
 ],
-"2026-12-30": [
-[
-1140,
-1380,
-"off"
-]
-],
+"2026-12-30": [],
 "2026-12-31": []
 }
 },
@@ -3811,8 +3386,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-1.2": {
 "2026-12-04": "ScheduleApplies",
@@ -3841,8 +3416,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-2.1": {
 "2026-12-04": "ScheduleApplies",
@@ -3871,8 +3446,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-2.2": {
 "2026-12-04": "ScheduleApplies",
@@ -3901,8 +3476,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-3.1": {
 "2026-12-04": "ScheduleApplies",
@@ -3931,8 +3506,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-3.2": {
 "2026-12-04": "ScheduleApplies",
@@ -3961,8 +3536,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-4.1": {
 "2026-12-04": "ScheduleApplies",
@@ -3991,8 +3566,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-4.2": {
 "2026-12-04": "ScheduleApplies",
@@ -4021,8 +3596,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-5.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4051,8 +3626,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-5.2": {
 "2026-12-04": "ScheduleApplies",
@@ -4081,8 +3656,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-6.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4111,8 +3686,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "cek-6.2": {
 "2026-12-04": "ScheduleApplies",
@@ -4141,8 +3716,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-1.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4171,8 +3746,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-10.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4201,8 +3776,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-11.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4231,8 +3806,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-12.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4261,8 +3836,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-13.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4291,8 +3866,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-14.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4321,8 +3896,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-15.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4351,8 +3926,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-16.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4381,8 +3956,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-17.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4411,8 +3986,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-18.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4441,8 +4016,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-2.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4471,8 +4046,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-3.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4501,8 +4076,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-4.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4531,8 +4106,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-5.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4561,8 +4136,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-6.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4591,8 +4166,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-7.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4621,8 +4196,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-8.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4651,8 +4226,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 },
 "yasno-dnem-9.1": {
 "2026-12-04": "ScheduleApplies",
@@ -4681,8 +4256,8 @@
 "2026-12-27": "ScheduleApplies",
 "2026-12-28": "ScheduleApplies",
 "2026-12-29": "ScheduleApplies",
-"2026-12-30": "ScheduleApplies",
-"2026-12-31": "WaitingForSchedule"
+"2026-12-30": "EmergencyShutdowns",
+"2026-12-31": "EmergencyShutdowns"
 }
 }
 }
