@@ -13,7 +13,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261224
 DTEND;VALUE=DATE:20261225
 SUMMARY:🔴 10:00–13:00, 19:30–23:30
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 00:59
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 05:34
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -32,7 +32,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261225
 DTEND;VALUE=DATE:20261226
 SUMMARY:🔴 06:00–08:30
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 00:59
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 05:34
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -46,7 +46,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
 SUMMARY:🟢 Без відключень
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 00:59
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 05:34
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -55,7 +55,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
 SUMMARY:🟢 Без відключень
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 00:59
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 05:34
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -64,7 +64,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:🔴 07:30–11:30, 18:00–22:00
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 00:59
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 05:34
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -83,7 +83,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261229
 DTEND;VALUE=DATE:20261230
 SUMMARY:🔴 15:00–19:00
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 00:59
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 05:34
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -97,7 +97,7 @@ DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:⚠️ Екстрені відключення — графік не діє
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 00:59
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 05:34
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -105,43 +105,40 @@ UID:013bade34378bb2fe3e55f89258e061972b56439@svitlo
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:⚠️ Екстрені відключення — графік не діє
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 00:59
+SUMMARY:🔴 00:00–06:00, 09:00–16:30, 19:30–24:00
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 05:34
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:О 00:00 відключення світла (до 06:00)
+TRIGGER;VALUE=DATE-TIME:20261230T214500Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:О 09:00 відключення світла (до 16:30)
+TRIGGER;VALUE=DATE-TIME:20261231T064500Z
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:О 19:30 відключення світла (до 24:00)
+TRIGGER;VALUE=DATE-TIME:20261231T171500Z
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:38fe7b54772d494a3a0b6e88a9f8dc601afdd038@svitlo
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:⚠️ Екстрені відключення — графік не діє
-DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 00:59
+SUMMARY:⚠️ Графік ще не опубліковано — години можуть змінитись
+DESCRIPTION:Катеринівська (Катеринівська 4) · черга 4.1\nГрафік оператора від: Yasno, 31.12 05:34
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:a231928ded3b3ee4794628f9c1d41acb36c3730b@svitlo
-DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:⚠️ Екстрені відключення — графік не діє
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚠️ Екстрені відключення — графік не діє
-TRIGGER:PT0S
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:3e7bc18cef839af6f256695e4d466e72f5be084a@svitlo
+UID:96cd230ec1d05cf9119e9a6acaf702a247ed7117@svitlo
 DTSTAMP:20261201T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:⚠️ Екстрені відключення — графік не діє
+SUMMARY:⚠️ Графік ще не опубліковано — години можуть змінитись
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:⚠️ Екстрені відключення — графік не діє
-TRIGGER:PT0S
-END:VALARM
 END:VEVENT
 END:VCALENDAR
