@@ -13,7 +13,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261224T103000Z
 DTEND:20261224T130000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -27,7 +27,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261224T140000Z
 DTEND:20261224T180000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -41,7 +41,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261226T180000Z
 DTEND:20261226T220000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -55,7 +55,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261228T090000Z
 DTEND:20261228T130000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -69,7 +69,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261228T193000Z
 DTEND:20261228T220000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -83,7 +83,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261229T060000Z
 DTEND:20261229T100000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -97,7 +97,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261229T103000Z
 DTEND:20261229T110000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -111,7 +111,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261229T163000Z
 DTEND:20261229T203000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -125,7 +125,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261231T000000Z
 DTEND:20261231T060000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -139,7 +139,7 @@ DTSTAMP:20261201T000000Z
 DTSTART:20261231T103000Z
 DTEND:20261231T143000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -148,12 +148,12 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:f319ebfa4a88704216aa69389f04a5dcf658f77d@svitlo
+UID:d47aed74c27084296c4eda232d3e03fac2bdac04@svitlo
 DTSTAMP:20261201T000000Z
 DTSTART:20261231T210000Z
-DTEND:20261231T220000Z
+DTEND:20261231T213000Z
 SUMMARY:🔴 Немає світла
-DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 13:31
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -162,11 +162,17 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:d42a9d6bd6bdd3e8ced96a121a15a97eb4313661@svitlo
+UID:38dda4c4d1d3910bfebd78d4beb91e727e16621e@svitlo
 DTSTAMP:20261201T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:⚠️ Графік ще не опубліковано — години можуть змінитись
+DTSTART:20270101T073000Z
+DTEND:20270101T110000Z
+SUMMARY:🔴 Немає світла
+DESCRIPTION:Дім (Університетський 10) · черга 8.1\nГрафік оператора від: Yasno, 31.12 20:58
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Через 15 хв відключення світла
+TRIGGER:-PT15M
+END:VALARM
 END:VEVENT
 END:VCALENDAR
